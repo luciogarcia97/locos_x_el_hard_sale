@@ -1,5 +1,41 @@
 [
   {
+    "id": "epz-auriculares-epz-g20-pro",
+    "name": "Auriculares EPZ G20 PRO",
+    "brand": "EPZ",
+    "category": "Auriculares",
+    "origin": "Nuevo de review",
+    "condition": "Completo, como nuevo",
+    "price": 90000,
+    "status": "disponible",
+    "images": [
+      "images/products/epz-auriculares-epz-g20-pro-mx62ybsgi4m.webp",
+      "images/products/epz-auriculares-epz-g20-pro-mx62ym5u2dj.webp",
+      "images/products/epz-auriculares-epz-g20-pro-mx62ynqvwj8.webp"
+    ],
+    "highlights": [
+      "in ear",
+      "cableados",
+      "mic acoplable"
+    ],
+    "specs": [
+      {
+        "label": "Conexion",
+        "value": "USB-C"
+      },
+      {
+        "label": "Mic",
+        "value": "Doble Microfono"
+      },
+      {
+        "label": "Formato",
+        "value": "In ear"
+      }
+    ],
+    "description": "Completo en caja, usado solamente para review. Excelente para juegos FPS",
+    "reviewUrl": "https://www.youtube.com/watch?v=vYjYcbveUxg"
+  },
+  {
     "id": "rk-r99-halo",
     "name": "Teclado Royal Kludge RK R99 Halo Inalámbrico",
     "brand": "Royal Kludge",
